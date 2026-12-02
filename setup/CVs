@@ -1,0 +1,37 @@
+7
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 1900, 53453     ! CV1: GLU119@OE1 (Glu286) - WAT15896@H2 (nucleophilic water)
+$END
+
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 53453, 53451     ! CV2: WAT15896@H2 - WAT15896@O
+$END
+
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 53451, 7075     ! CV3: WAT15896@O - ATP451@PG
+box = 1.0, 3.5
+$END
+
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 7075, 7078     ! CV4: ATP451@PG - ATP451@O3B
+$END
+ 
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 7117, 7077    ! CV5: MG452 - ATP451@O3G
+$END
+
+$COLVAR
+COLVAR_type = "BOND"
+atoms = 53453, 7077    ! CV6: WAT15896@H2 - ATP451@O3G
+$END
+
+$COLVAR
+COLVAR_type = "PPLANE"
+atoms = 7075, 7074, 7076, 7077   ! CV7: ATP451@PG vs plane of O1G, O2G, O3G (P-gamma inversion)
+$END
+
